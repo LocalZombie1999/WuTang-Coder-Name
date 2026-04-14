@@ -30,6 +30,19 @@ struct ContentView: View {
                 }
                 .padding()
             
+            Button {
+                //TODO: Action :P
+            } label: {
+                Image("wu-tang-button")
+                Text("Get It!")
+            }
+            .font(.title2)
+            .fontWeight(.bold)
+            .foregroundStyle(.yellow)
+            .buttonStyle(.borderedProminent)
+            .tint(.black)
+
+            
             Spacer()
             
             Image("wu-tang")
